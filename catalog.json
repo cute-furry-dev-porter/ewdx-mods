@@ -1,0 +1,367 @@
+{
+ "version": 1,
+ "updated": "2026-11-30",
+ "mods": [
+  {
+   "id": "gaz-membrane",
+   "name": "Invader Zim: Gaz Membrane",
+   "author": "SteamPeeps",
+   "tags": [
+    "Skins",
+    "Sachiho"
+   ],
+   "desc": "Gaz Membrane skin for Sachiho — 1 skin + 8 alts (willing/unwilling, clothing tear, bra options). Pick your alt after install with ⚙.",
+   "thread": "https://discord.com/channels/589818823075430450/1575607120785838110",
+   "hosted": true,
+   "size": 224656,
+   "files": [
+    {
+     "name": "GazMembrane.zip",
+     "url": "https://github.com/cute-furry-dev-porter/ewdx-mods/releases/download/mods-v1/GazMembrane.zip",
+     "size": 224656
+    }
+   ]
+  },
+  {
+   "id": "assed-up-hornet-kim",
+   "name": "ASSED UP Hornet — Kim skin",
+   "author": "SteamPeeps",
+   "tags": [
+    "Bees",
+    "Skins",
+    "Character Overhauls"
+   ],
+   "desc": "Kim heroine skin pack for the ASSED UP Hornet overhaul. Made for ASS v0.8.2 — install ASS first.",
+   "thread": "https://discord.com/channels/589818823075430450/1566172740736651334",
+   "hosted": true,
+   "size": 5327783,
+   "files": [
+    {
+     "name": "ASSED_UP_Hornet_Kim.zip",
+     "url": "https://github.com/cute-furry-dev-porter/ewdx-mods/releases/download/mods-v1/ASSED_UP_Hornet_Kim.zip",
+     "size": 5327783
+    }
+   ]
+  },
+  {
+   "id": "steampeeps-overhauled-hornet-everdriven-",
+   "name": "SteamPeeps overhauled hornet (Everdriven version) code edit for all 3 vore sequences",
+   "author": "GRIMMOURST",
+   "tags": [
+    "Bees",
+    "Misc Edits"
+   ],
+   "desc": "Code edit for all 3 Hornet vore sequences, based on ASSED UP Hornet (EverDriven/ASS).",
+   "thread": "https://discord.com/channels/589818823075430450/1566907092101636136",
+   "hosted": false
+  },
+  {
+   "id": "ass-v0-8-2-argarock-s-struggle-system",
+   "name": "ASS v0.8.2 (Argarock's Struggle System)",
+   "author": "Argarock",
+   "tags": [
+    "Animations",
+    "Lamia",
+    "Worm",
+    "Puki/Lambda",
+    "Misc Edits",
+    "Game versions"
+   ],
+   "desc": "Argarock's Struggle System — big gameplay overhaul. Runs as its own game version in the launcher (own save).",
+   "thread": "https://discord.com/channels/589818823075430450/1347698388849786912",
+   "hosted": false
+  },
+  {
+   "id": "lovedoll-toy-factory-skin",
+   "name": "LOVEDOLL TOY FACTORY SKIN",
+   "author": "𝓂𝕀ᒪҜρ𝑜м𝐚✨",
+   "tags": [
+    "Dryad",
+    "Skins"
+   ],
+   "desc": "Toy-factory doll skin for the Dryad (m_mon7.bmp).",
+   "thread": "https://discord.com/channels/589818823075430450/1574444595868344350",
+   "hosted": false
+  },
+  {
+   "id": "wolfman-cv",
+   "name": "Wolfman CV",
+   "author": "Eric Smalls",
+   "tags": [
+    "Character Overhauls",
+    "Skins",
+    "Lizardman"
+   ],
+   "desc": "Newer CV for Wolfman (Lizardman/General character), with separate lizardman and general version folders to mix and match.",
+   "thread": "https://discord.com/channels/589818823075430450/1452431350853533818",
+   "hosted": false
+  },
+  {
+   "id": "cyberpunk-edgerunners-rebecca-usaco",
+   "name": "Cyberpunk EDGERUNNERS - Rebecca! (USACO)",
+   "author": "Roe",
+   "tags": [
+    "Skins",
+    "Usaco"
+   ],
+   "desc": "Rebecca cyberware skin for USACO; 48 total variations including a bunny suit, two hair colors and a futa version.",
+   "thread": "https://discord.com/channels/589818823075430450/1575375062402465953",
+   "hosted": false
+  },
+  {
+   "id": "usaco-armory-assault-rifle",
+   "name": "USACO Armory - Assault Rifle",
+   "author": "Maladash",
+   "tags": [
+    "Character Overhauls",
+    "Usaco",
+    "Misc Edits",
+    "Animations"
+   ],
+   "desc": "CV-47 assault rifle (plus bonus AMR) overhaul for USACO with reworked animations.",
+   "thread": "https://discord.com/channels/589818823075430450/1575921555349971125",
+   "hosted": false
+  },
+  {
+   "id": "mawile-2-0",
+   "name": "Mawile 2.0",
+   "author": "Argarock",
+   "tags": [
+    "Animations",
+    "Character Overhauls",
+    "Misc Edits",
+    "Puki/Lambda",
+    "Skins"
+   ],
+   "desc": "Mawile 2.0 update with ASS/Charmed-system compatibility, new Keep Down, Spit Out and Charmed animations.",
+   "thread": "https://discord.com/channels/589818823075430450/1547121033021104239",
+   "hosted": false
+  },
+  {
+   "id": "five-nights-at-fazeclaires-skins-cally3d",
+   "name": "Five Nights at FazeClaires Skins Cally3d",
+   "author": "Mugen_Isapx98",
+   "tags": [
+    "Dryad",
+    "Skins"
+   ],
+   "desc": "Five Nights at Freddy's Cally3d-designed skins for Dryad.",
+   "thread": "https://discord.com/channels/589818823075430450/1426739717621153822",
+   "hosted": false
+  },
+  {
+   "id": "narmaya-granblue-fantasy-katana-sachiho-",
+   "name": "Narmaya (Granblue Fantasy) + Katana Sachiho Update",
+   "author": "opalump",
+   "tags": [
+    "Sachiho"
+   ],
+   "desc": "Narmaya skin drawn on Remilia Scarlet, plus katana Sachiho update; mots need the new Eff bmps.",
+   "thread": "https://discord.com/channels/589818823075430450/1574846381443518495",
+   "hosted": false
+  },
+  {
+   "id": "psr-player-skin-randomizer",
+   "name": "PSR (Player Skin Randomizer)",
+   "author": "GRIMMOURST",
+   "tags": [
+    "Mirea",
+    "TG0-07",
+    "Usaco",
+    "Misc Edits",
+    "Sachiho"
+   ],
+   "desc": "Player Skin Randomizer edit for v0.9.2 that randomizes enemy/player skin files, guide included in archive.",
+   "thread": "https://discord.com/channels/589818823075430450/1570106898085191781",
+   "hosted": false
+  },
+  {
+   "id": "porting-enemy-mods-between-v0-0-9-and-v0",
+   "name": "Porting Enemy Mods Between v0.0.9 and v0.0.9.2",
+   "author": "Qa'Tarik",
+   "tags": [
+    "Misc Edits"
+   ],
+   "desc": "Guide plus ported code edits to move v0.0.9 enemy mods to v0.0.9.2 (renamed variables, sitebox parameters).",
+   "thread": "https://discord.com/channels/589818823075430450/1477778521249284249",
+   "hosted": false
+  },
+  {
+   "id": "alice-noa-batman4014",
+   "name": "Alice Noa (Batman4014)",
+   "author": "Dark Swordsman",
+   "tags": [
+    "TG0-07",
+    "Skins"
+   ],
+   "desc": "Recreation of Batman4014's OC Alice Noa as a TG0-07 skin.",
+   "thread": "https://discord.com/channels/589818823075430450/1573741206918275182",
+   "hosted": false
+  },
+  {
+   "id": "sayaka-miki-madoka-magica",
+   "name": "Sayaka Miki/Madoka Magica",
+   "author": "Rodrigessanunga",
+   "tags": [
+    "Mirea",
+    "Misc Edits",
+    "Skins"
+   ],
+   "desc": "Sayaka (Madoka Magica) skin with show music; mot files fixed for boots, replace the data folder.",
+   "thread": "https://discord.com/channels/589818823075430450/1573695859533815971",
+   "hosted": false
+  },
+  {
+   "id": "chimes-fredina-s-wishful-desires",
+   "name": "Chimes (Fredina's Wishful Desires)",
+   "author": "Mugen_Isapx98",
+   "tags": [
+    "Dryad",
+    "Skins"
+   ],
+   "desc": "FNAF-style skin for Dryad (Chimes/Fredina's Wishful Desires), FNAF NSFW fan-game style by Wondersworkshop.",
+   "thread": "https://discord.com/channels/589818823075430450/1571911738608324639",
+   "hosted": false
+  },
+  {
+   "id": "cybees-cyber-bees",
+   "name": "CyBEES (Cyber bees)",
+   "author": "az37",
+   "tags": [
+    "Bees",
+    "Skins",
+    "Bosses"
+   ],
+   "desc": "Cyber-styled reskins of the honey bees, honey worms and queen bee boss skins.",
+   "thread": "https://discord.com/channels/589818823075430450/1571313405921464350",
+   "hosted": false
+  },
+  {
+   "id": "archipelago-multiworld-randomizer",
+   "name": "Archipelago Multiworld Randomizer",
+   "author": "0x40",
+   "tags": [
+    "Misc Edits"
+   ],
+   "desc": "Archipelago multiworld/co-op randomizer integration for Echidna Wars DX (random start stage/character, item unlocks).",
+   "thread": "https://discord.com/channels/589818823075430450/1571564649688735784",
+   "hosted": false
+  },
+  {
+   "id": "glubbelys-wormageddon",
+   "name": "Glubbelys Wormageddon",
+   "author": "🔵 Glubbly 🔵",
+   "tags": [
+    "Character Overhauls",
+    "Worm",
+    "Map Edits",
+    "Animations"
+   ],
+   "desc": "Full worm overhaul: new vore-chain/resist/idle/attack animations, internals, attack patterns and stage files.",
+   "thread": "https://discord.com/channels/589818823075430450/1408800052671156395",
+   "hosted": false
+  },
+  {
+   "id": "void",
+   "name": "Void",
+   "author": "Ricyo",
+   "tags": [
+    "Character Overhauls",
+    "Animations",
+    "Cybele"
+   ],
+   "desc": "Cybele replacement: mysterious woman in full-body tights with tail swallowing and futa; requires HSP code edit.",
+   "thread": "https://discord.com/channels/589818823075430450/1369324664911953990",
+   "hosted": false
+  },
+  {
+   "id": "shadowmaw",
+   "name": "Shadowmaw",
+   "author": "Dig",
+   "tags": [
+    "Worm",
+    "Skins",
+    "Animations"
+   ],
+   "desc": "Purple goo-snake worm skin made for Jack, including .mot animation fixes for the underbelly.",
+   "thread": "https://discord.com/channels/589818823075430450/1403386080807358594",
+   "hosted": false
+  },
+  {
+   "id": "blue-internals-worm-skin",
+   "name": "Blue internals worm skin",
+   "author": "az37",
+   "tags": [
+    "Worm",
+    "Skins",
+    "Misc Edits"
+   ],
+   "desc": "Worm skin with recolored enemy internals; two colour versions plus a thin-tongue variant.",
+   "thread": "https://discord.com/channels/589818823075430450/1571131365347299501",
+   "hosted": false
+  },
+  {
+   "id": "remillia-scarlet-futa",
+   "name": "Remillia Scarlet (Futa)",
+   "author": "Mugen_Isapx98",
+   "tags": [
+    "Mirea",
+    "Skins"
+   ],
+   "desc": "Remilia Scarlet (futa) escape skin for Mirea.",
+   "thread": "https://discord.com/channels/589818823075430450/1562578683779092480",
+   "hosted": false
+  },
+  {
+   "id": "hoshimi-miyabi-zenless-zone-zero",
+   "name": "Hoshimi Miyabi (zenless zone zero)",
+   "author": "opalump",
+   "tags": [
+    "Sachiho"
+   ],
+   "desc": "Hoshimi Miyabi skin using the beta katana Sachiho mots.",
+   "thread": "https://discord.com/channels/589818823075430450/1570689131317829712",
+   "hosted": false
+  },
+  {
+   "id": "pistol-round-updated-usaco-handguns",
+   "name": "Pistol Round: Updated USACO Handguns!",
+   "author": "Maladash",
+   "tags": [
+    "Usaco",
+    "Skins",
+    "Animations"
+   ],
+   "desc": "Three selectable USACO handguns with 3 skins each, unique SFX, upgraded knife and reload-animation compatibility.",
+   "thread": "https://discord.com/channels/589818823075430450/1570710528198971393",
+   "hosted": false
+  },
+  {
+   "id": "andrea-dryad-undine",
+   "name": "Andrea Dryad/Undine",
+   "author": "Crabb",
+   "tags": [
+    "Dryad",
+    "Animations",
+    "Skins"
+   ],
+   "desc": "Andrea skin for Dryad and Undine with micro-adjusted animations and reworked Undine hair.",
+   "thread": "https://discord.com/channels/589818823075430450/1421518633305112717",
+   "hosted": false
+  },
+  {
+   "id": "assed-up-hornet",
+   "name": "ASSED UP Hornet",
+   "author": "SteamPeeps",
+   "tags": [
+    "Character Overhauls",
+    "Animations",
+    "Skins",
+    "Bees"
+   ],
+   "desc": "Complete overhaul of Hornet (killer bee) interactions for ASS v0.8.2/EverDriven, with per-character skin packs.",
+   "thread": "https://discord.com/channels/589818823075430450/1566172740736651334",
+   "hosted": false
+  }
+ ]
+}
